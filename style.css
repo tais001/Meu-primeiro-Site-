@@ -1,0 +1,51 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+
+    background: #ffe6f0;
+    color: #d95b8a;
+
+    .container {
+        background: rgba(255, 250, 252, 0.95);
+        padding: 40px;
+        border-radius: 25px;
+
+        border: 2px solid #f5b6cc;
+        box-shadow: 0 8px 25px rgba(180, 100, 130, 0.15);
+    }
+    h1 {
+        text-align: center;
+        color: #d95b8a;
+        font-size: 42px;
+    }
+h2 {
+    margin-top: 35px;
+    color: #d95b8a;
+}
+p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+li {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+h1::before {
+    content: "🌸";
+}
+h1::after {
+    content: "🌸";
+}
+h2::before {
+    content: "🌸";
+}
+
+::selection {
+    background: #f5a9c5;
+    color:white
+}
+}
